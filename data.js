@@ -113,9 +113,23 @@ window.FTC_DATA = {
         title: "Hành trình chinh phục đấu trường quốc tế",
         subtitle: "Các mốc thời gian dự kiến cho mùa giải FIRST Tech Challenge Vietnam 2026–2027.",
         steps: [
-          { date: "09 / 2026", title: "Kickoff", desc: "Công bố chính thức thử thách BIOBUZZ™ toàn cầu & mở cổng đăng ký đội thi Việt Nam." },
+          {
+            date: "09 / 2026",
+            title: "Kickoff",
+            desc: "Công bố chính thức thử thách BIOBUZZ™ toàn cầu & mở cổng đăng ký đội thi Việt Nam.",
+            link: "https://www.facebook.com/share/p/1K6hAp3Lyt/",
+            linkLabel: "Xem bài viết Kickoff ↗",
+            external: true
+          },
           { date: "12 / 2026", title: "Đóng đơn", desc: "Chốt danh sách đội thi chính thức tham gia mùa giải FTC Vietnam 2026–2027." },
-          { date: "12/2026–01/2027", title: "Thử thách truyền thông", desc: "Các đội chia sẻ câu chuyện hành trình, sản phẩm sáng tạo và lan tỏa tinh thần STEM tới cộng đồng." },
+          {
+            date: "12/2026–01/2027",
+            title: "Thử thách truyền thông",
+            desc: "Các đội chia sẻ câu chuyện hành trình, sản phẩm sáng tạo và lan tỏa tinh thần STEM tới cộng đồng.",
+            link: "thu-thach-truyen-thong.html",
+            linkLabel: "Tìm hiểu thêm →",
+            external: false
+          },
           { date: "25–28/02/2027", title: "Regional Championship", desc: "FTC Vietnam Regional Championship — Tranh tài giành vé đại diện Việt Nam." },
           { date: "04–05 / 2027", title: "FIRST Championship", desc: "Đội vô địch & đạt giải cao nhất tiến tới giải vô địch thế giới tại Hoa Kỳ." }
         ]
@@ -267,9 +281,23 @@ window.FTC_DATA = {
         title: "Road to the World Championship",
         subtitle: "Estimated timeline for the FIRST Tech Challenge Vietnam 2026–2027 season.",
         steps: [
-          { date: "09 / 2026", title: "Kickoff", desc: "Global BIOBUZZ™ game reveal & Vietnam team registration opens." },
+          {
+            date: "09 / 2026",
+            title: "Kickoff",
+            desc: "Global BIOBUZZ™ game reveal & Vietnam team registration opens.",
+            link: "https://www.facebook.com/share/p/1K6hAp3Lyt/",
+            linkLabel: "View Kickoff Post ↗",
+            external: true
+          },
           { date: "12 / 2026", title: "Registration Closes", desc: "Finalizing the official roster of competing teams for FTC Vietnam 2026–2027." },
-          { date: "Dec 2026–Jan 2027", title: "Media Challenge", desc: "Teams share their journey, creative content, and STEM outreach stories with the community." },
+          {
+            date: "Dec 2026–Jan 2027",
+            title: "Media Challenge",
+            desc: "Teams share their journey, creative content, and STEM outreach stories with the community.",
+            link: "thu-thach-truyen-thong.html",
+            linkLabel: "Learn more →",
+            external: false
+          },
           { date: "Feb 25–28, 2027", title: "Regional Championship", desc: "FTC Vietnam Regional Championship — competing to represent Vietnam." },
           { date: "04–05 / 2027", title: "FIRST Championship", desc: "Top advancing teams represent Vietnam in the United States." }
         ]

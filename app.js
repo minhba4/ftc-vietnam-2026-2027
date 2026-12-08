@@ -191,6 +191,15 @@
           <span class="roadmap-date">${step.date}</span>
           <h3 class="roadmap-title">${step.title}</h3>
           <p class="roadmap-desc">${step.desc}</p>
+          ${
+            step.link
+              ? `<div class="roadmap-action">
+                  <a class="btn btn-outline btn-sm" href="${step.link}" ${
+                  step.external ? 'target="_blank" rel="noopener noreferrer"' : ""
+                }>${step.linkLabel}</a>
+                </div>`
+              : ""
+          }
         </article>`
       )
       .join("");
