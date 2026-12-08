@@ -7,7 +7,7 @@
   /* Official FIRST® CANOPY™ Color Palette (Page 9) */
   --canopy-teal: #003947;
   --canopy-olive: #A1A470;
-  --canopy-red: #B97064;
+  --canopy-red: #EBDAB7;
   --canopy-slate: #7F92A5;
   --canopy-sand: #EBDAB7;
   --ink-black: #000000;
@@ -27,8 +27,8 @@
   --canopy-forest: var(--canopy-teal);
   --canopy-emerald: var(--canopy-olive);
 
-  --ftc-orange: var(--canopy-red);
-  --ftc-orange-hover: #A45D52;
+  --ftc-orange: var(--canopy-sand);
+  --ftc-orange-hover: #DFC99B;
   --biobuzz-emerald: var(--biobuzz-ochre);
   --biobuzz-gold: var(--biobuzz-ochre);
   --biobuzz-honey: var(--biobuzz-yellow);
@@ -169,7 +169,12 @@ button {
 .brand-sub {
   font-size: 0.72rem;
   font-weight: 700;
-  color: var(--ftc-orange);
+  background-color: var(--canopy-sand);
+  color: var(--canopy-teal);
+  padding: 2px 7px;
+  border-radius: 4px;
+  width: fit-content;
+  margin-top: 2px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -266,9 +271,9 @@ button {
 }
 
 .btn-primary {
-  background-color: var(--canopy-red);
-  color: var(--white);
-  box-shadow: 0 8px 20px rgba(185, 112, 100, 0.28);
+  background-color: var(--canopy-sand);
+  color: var(--canopy-teal);
+  box-shadow: 0 8px 20px rgba(0, 57, 71, 0.14);
 }
 
 .btn-primary:hover {
@@ -395,7 +400,10 @@ button {
 }
 
 .hero-title .orange {
-  color: var(--ftc-orange);
+  background-color: var(--canopy-sand);
+  color: var(--canopy-teal);
+  padding: 0 10px;
+  border-radius: 8px;
 }
 
 .hero-desc {
@@ -633,9 +641,9 @@ button {
 }
 
 .tab-btn.active {
-  background-color: var(--ftc-orange);
-  color: var(--white);
-  border-color: var(--ftc-orange);
+  background-color: var(--canopy-sand);
+  color: var(--canopy-teal);
+  border-color: var(--canopy-sand);
 }
 
 .tab-panel {
