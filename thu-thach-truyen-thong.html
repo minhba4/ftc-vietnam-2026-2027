@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thử thách Truyền thông — FIRST® Tech Challenge Vietnam 2026–2027</title>
-  <meta name="description" content="Thông tin chi tiết về Thử thách Truyền thông mùa giải FIRST® CANOPY™ & BIOBUZZ™ tại FIRST® Tech Challenge Vietnam 2026–2027." />
+  <title>"WHAT'S YOUR BUZZWORD?" — Thử thách truyền thông FTC Vietnam 2026–2027</title>
+  <meta name="description" content='"What’s your BUZZword?" — Thử thách truyền thông tại FIRST® Tech Challenge Vietnam 2026 - 2027.' />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,8 +15,8 @@
 <body>
   <!-- Top Announcement Banner -->
   <div class="top-banner">
-    <span>Mùa giải 2026–2027: FIRST® CANOPY™ với thử thách BIOBUZZ™ chính thức khởi động tại Việt Nam!</span>
-    <a href="https://www.facebook.com/vn.ftc" target="_blank" rel="noopener noreferrer">Theo dõi Fanpage vn.ftc →</a>
+    <span id="mc-banner-text">Mùa giải 2026–2027: FIRST® CANOPY™ với thử thách BIOBUZZ™ chính thức khởi động tại Việt Nam!</span>
+    <a id="mc-banner-link" href="https://www.facebook.com/vn.ftc" target="_blank" rel="noopener noreferrer">Theo dõi Fanpage vn.ftc →</a>
   </div>
 
   <!-- Navbar -->
@@ -31,8 +31,9 @@
       </a>
 
       <div class="nav-actions">
-        <a href="index.html#roadmap" class="btn btn-outline btn-sm">← Quay lại Lộ trình</a>
-        <a href="https://www.facebook.com/share/p/1FG9zaaUju/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Xem bài gốc trên Facebook ↗</a>
+        <button id="mc-lang-btn" class="lang-btn" type="button">🇻🇳 VI</button>
+        <a id="mc-back-btn" href="index.html#roadmap" class="btn btn-outline btn-sm">← Quay lại Lộ trình</a>
+        <a id="mc-nav-submit" href="https://forms.gle/vuSC1AKqanF9eKWo7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta-desktop">Nộp bài dự thi tại đây ↗</a>
       </div>
     </div>
   </header>
@@ -43,31 +44,31 @@
       <div class="container">
         <div class="hero-grid" style="align-items: start;">
           <div>
-            <div class="season-pill">LỘ TRÌNH 12/2026–01/2027 • THỬ THÁCH TRUYỀN THÔNG</div>
+            <div class="season-pill" id="mc-pill">THỬ THÁCH TRUYỀN THÔNG • CHÍNH THỨC MỞ ĐƠN</div>
             <h1 class="hero-title">
-              <span class="hero-line">Thử thách Truyền thông</span>
+              <span class="hero-line" id="mc-title-1">“WHAT'S YOUR BUZZWORD?”</span>
               <span class="hero-line hero-line-brand"><span class="accent">FIRST® Tech Challenge </span><span class="orange">Vietnam</span></span>
             </h1>
-            <p class="hero-desc">
-              Không chỉ là kỹ thuật lắp ráp và lập trình robot, Thử thách Truyền thông là sân chơi để các đội thi kể câu chuyện sáng tạo, lan tỏa tinh thần STEM, <em>Gracious Professionalism®</em> và thông điệp bảo tồn đa dạng sinh học của <strong>FIRST® CANOPY™</strong> &amp; <strong>BIOBUZZ™ presented by RTX</strong> tới cộng đồng.
+            <p class="hero-desc" id="mc-hero-sub">
+              Mùa giải 2026 – 2027 • Nơi mỗi đội thi kể câu chuyện độc bản của mình qua từ khóa đặc trưng “BUZZword”.
             </p>
 
             <div class="hero-cta">
-              <a href="https://www.facebook.com/share/p/1FG9zaaUju/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Đọc thông báo chính thức trên Facebook ↗</a>
-              <a href="https://www.facebook.com/groups/ftcvncommunity" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Tham gia Community Group ↗</a>
+              <a id="mc-submit-hero" href="https://forms.gle/vuSC1AKqanF9eKWo7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Nộp bài dự thi tại đây ↗</a>
+              <a id="mc-fb-btn" href="https://www.facebook.com/share/p/1FG9zaaUju/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Xem bài viết gốc trên Facebook ↗</a>
             </div>
 
             <div class="organizer-note">
               <span>🏛️</span>
-              <span>Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)</span>
+              <span id="mc-organizer">Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)</span>
             </div>
           </div>
 
           <!-- Embedded Official Facebook Post -->
           <div class="season-card" style="padding: 22px;">
             <div class="season-card-header" style="margin-bottom: 14px;">
-              <span class="season-badge">BÀI VIẾT CHÍNH THỨC</span>
-              <a href="https://www.facebook.com/share/p/1FG9zaaUju/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; color: var(--biobuzz-cream); text-decoration: underline;">Mở trên Facebook ↗</a>
+              <span class="season-badge" id="mc-card-badge">BÀI VIẾT CHÍNH THỨC</span>
+              <a href="https://www.facebook.com/share/p/1FG9zaaUju/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; color: var(--biobuzz-cream); text-decoration: underline;">Facebook vn.ftc ↗</a>
             </div>
             <div style="background: #FFFFFF; border-radius: 12px; overflow: hidden; display: flex; justify-content: center;">
               <iframe
@@ -79,56 +80,83 @@
                 frameborder="0"
                 allowfullscreen="true"
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                title="Bài viết chính thức Thử thách truyền thông FTC Vietnam"></iframe>
+                title="WHAT'S YOUR BUZZWORD? — FIRST Tech Challenge Vietnam 2026-2027"></iframe>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Highlights -->
+    <!-- 1. Giới thiệu thử thách & 2. Cách tham gia -->
     <section class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Giá trị &amp; Nội dung</span>
-          <h2 class="section-title">Các đội thi chuẩn bị gì cho Thử thách Truyền thông?</h2>
-          <p class="section-subtitle">
-            Tổng hợp các hướng tiếp cận phổ biến theo chuẩn giải thưởng &amp; hoạt động truyền thông của FTC Vietnam (chi tiết thể lệ, mốc nộp bài và tiêu chí chấm điểm vui lòng xem tại bài viết chính thức phía trên).
-          </p>
-        </div>
-
         <div class="pillars-grid">
           <article class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">📣</div>
-            <h3 class="pillar-title">Xây dựng bản sắc đội thi</h3>
-            <p class="pillar-desc">
-              Giới thiệu tên đội, số hiệu, thành viên, câu chuyện hình thành và định vị hình ảnh nhất quán trên các kênh mạng xã hội.
+            <div class="pillar-icon" aria-hidden="true">💬</div>
+            <h2 class="pillar-title" style="font-size: 1.4rem;" id="sec-intro-title">Giới thiệu thử thách</h2>
+            <p class="pillar-desc" id="sec-intro-desc" style="font-size: 1rem;">
+              "What's your BUZZword?" là thử thách truyền thông tại FIRST® Tech Challenge Vietnam 2026 - 2027, nơi mỗi đội thi có cơ hội kể câu chuyện của mình thông qua một từ khóa đặc trưng – “BUZZword” – do chính team lựa chọn. Đây không chỉ là bài dự thi, mà còn là dịp để các đội thể hiện màu sắc độc bản, tinh thần đồng đội và cá tính sáng tạo trên hành trình chinh phục đấu trường robotics.
             </p>
           </article>
 
           <article class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">🎬</div>
-            <h3 class="pillar-title">Ghi lại hành trình chế tạo</h3>
-            <p class="pillar-desc">
-              Chia sẻ quá trình thiết kế CAD, thử nghiệm cơ khí, lập trình Autonomous/TeleOp và những bài học vượt khó cùng đồng đội.
+            <div class="pillar-icon" aria-hidden="true">🎥</div>
+            <h2 class="pillar-title" style="font-size: 1.4rem;" id="sec-how-title">Cách tham gia</h2>
+            <p class="pillar-desc" id="sec-how-desc" style="font-size: 1rem;">
+              Mỗi đội thực hiện <strong>01 video truyền thông</strong> (thời lượng <strong>tối đa 120 giây</strong>, tỷ lệ khung hình <strong>16:9</strong>). Trong video, hãy giới thiệu đội thi theo cách riêng, lấy "BUZZword" đã lựa chọn làm chủ đề xuyên suốt.
             </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Mốc thời gian quan trọng -->
+    <section class="section start-bg">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" id="sec-time-eyebrow">Lịch trình chi tiết</span>
+          <h2 class="section-title" id="sec-time-title">Mốc thời gian quan trọng</h2>
+        </div>
+
+        <div class="roadmap-grid" style="grid-template-columns: repeat(4, 1fr);" id="mc-timeline">
+          <article class="roadmap-step">
+            <span class="roadmap-date">07.12.2026</span>
+            <h3 class="roadmap-title">Mở đơn</h3>
+            <p class="roadmap-desc">Chính thức mở cổng nhận bài dự thi “What's your BUZZword?”.</p>
           </article>
 
-          <article class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">🌱</div>
-            <h3 class="pillar-title">Lan tỏa STEM &amp; BIOBUZZ™</h3>
-            <p class="pillar-desc">
-              Tổ chức hoạt động chia sẻ STEM tới học sinh địa phương, gắn kết thông điệp bảo vệ đa dạng sinh học của FIRST® CANOPY™.
-            </p>
+          <article class="roadmap-step">
+            <span class="roadmap-date">31.12.2026</span>
+            <h3 class="roadmap-title">Đóng đơn</h3>
+            <p class="roadmap-desc">Hạn chót nộp bài dự thi: <strong>20h00 ngày 31.12.2026</strong>.</p>
           </article>
 
-          <article class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">🎨</div>
-            <h3 class="pillar-title">Tuân thủ Brand Guide</h3>
-            <p class="pillar-desc">
-              Sử dụng đúng logo lockup, màu sắc và quy chuẩn tên gọi FIRST® CANOPY™ &amp; BIOBUZZ™ presented by RTX trong các ấn phẩm truyền thông.
-            </p>
+          <article class="roadmap-step">
+            <span class="roadmap-date">02.01 – 09.01.2027</span>
+            <h3 class="roadmap-title">Bình chọn trên fanpage</h3>
+            <p class="roadmap-desc">Từ <strong>19h00 ngày 02.01.2027</strong> đến <strong>19h00 ngày 09.01.2027</strong> tại fanpage vn.ftc.</p>
           </article>
+
+          <article class="roadmap-step">
+            <span class="roadmap-date">11.01.2027</span>
+            <h3 class="roadmap-title">Công bố 02 đội chiến thắng</h3>
+            <p class="roadmap-desc">Vinh danh 02 đội có video được yêu thích nhất mùa giải 2026–2027.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Giải thưởng + CTA Nộp bài -->
+    <section class="section season-spotlight">
+      <div class="container" style="text-align: center; max-width: 760px;">
+        <span class="eyebrow" style="justify-content: center;" id="sec-prize-eyebrow">Phần thưởng</span>
+        <h2 class="section-title" id="sec-prize-title" style="color: #FFFFFF;">Giải thưởng</h2>
+        <p class="section-subtitle" id="sec-prize-desc" style="margin: 0 auto 28px; color: #E5E4DF;">
+          Đặc biệt, <strong>02 đội có video được yêu thích nhất</strong> sẽ nhận những phần quà độc quyền từ FIRST® Tech Challenge Vietnam 2026 - 2027!
+        </p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;">
+          <a id="mc-submit-bottom" href="https://forms.gle/vuSC1AKqanF9eKWo7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Nộp bài dự thi tại đây ↗</a>
+          <a id="mc-back-bottom" href="index.html" class="btn btn-outline-light">← Về trang chủ FTC Vietnam</a>
         </div>
       </div>
     </section>
@@ -146,5 +174,115 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const COPY = {
+        vi: {
+          bannerText: "Mùa giải 2026–2027: FIRST® CANOPY™ với thử thách BIOBUZZ™ chính thức khởi động tại Việt Nam!",
+          bannerLink: "Theo dõi Fanpage vn.ftc →",
+          backBtn: "← Quay lại Lộ trình",
+          submitBtn: "Nộp bài dự thi tại đây ↗",
+          pill: "THỬ THÁCH TRUYỀN THÔNG • CHÍNH THỨC MỞ ĐƠN",
+          heroSub: "Mùa giải 2026 – 2027 • Nơi mỗi đội thi kể câu chuyện độc bản của mình qua từ khóa đặc trưng “BUZZword”.",
+          fbBtn: "Xem bài viết gốc trên Facebook ↗",
+          organizer: "Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)",
+          cardBadge: "BÀI VIẾT CHÍNH THỨC",
+          introTitle: "Giới thiệu thử thách",
+          introDesc: '"What\'s your BUZZword?" là thử thách truyền thông tại FIRST® Tech Challenge Vietnam 2026 - 2027, nơi mỗi đội thi có cơ hội kể câu chuyện của mình thông qua một từ khóa đặc trưng – “BUZZword” – do chính team lựa chọn. Đây không chỉ là bài dự thi, mà còn là dịp để các đội thể hiện màu sắc độc bản, tinh thần đồng đội và cá tính sáng tạo trên hành trình chinh phục đấu trường robotics.',
+          howTitle: "Cách tham gia",
+          howDesc: 'Mỗi đội thực hiện <strong>01 video truyền thông</strong> (thời lượng <strong>tối đa 120 giây</strong>, tỷ lệ khung hình <strong>16:9</strong>). Trong video, hãy giới thiệu đội thi theo cách riêng, lấy "BUZZword" đã lựa chọn làm chủ đề xuyên suốt.',
+          timeEyebrow: "Lịch trình chi tiết",
+          timeTitle: "Mốc thời gian quan trọng",
+          timeline: [
+            { date: "07.12.2026", title: "Mở đơn", desc: "Chính thức mở cổng nhận bài dự thi “What's your BUZZword?”." },
+            { date: "31.12.2026", title: "Đóng đơn", desc: "Hạn chót nộp bài dự thi: <strong>20h00 ngày 31.12.2026</strong>." },
+            { date: "02.01 – 09.01.2027", title: "Bình chọn trên fanpage", desc: "Từ <strong>19h00 ngày 02.01.2027</strong> đến <strong>19h00 ngày 09.01.2027</strong> tại fanpage vn.ftc." },
+            { date: "11.01.2027", title: "Công bố 02 đội chiến thắng", desc: "Vinh danh 02 đội có video được yêu thích nhất mùa giải 2026–2027." }
+          ],
+          prizeEyebrow: "Phần thưởng",
+          prizeTitle: "Giải thưởng",
+          prizeDesc: "Đặc biệt, <strong>02 đội có video được yêu thích nhất</strong> sẽ nhận những phần quà độc quyền từ FIRST® Tech Challenge Vietnam 2026 - 2027!",
+          backBottom: "← Về trang chủ FTC Vietnam"
+        },
+        en: {
+          bannerText: "2026–2027 Season: FIRST® CANOPY™ featuring BIOBUZZ™ is kicking off in Vietnam!",
+          bannerLink: "Follow vn.ftc Fanpage →",
+          backBtn: "← Back to Roadmap",
+          submitBtn: "Submit your entry here ↗",
+          pill: "MEDIA CHALLENGE • NOW OPEN",
+          heroSub: "2026 – 2027 Season • Tell your team's story through a “BUZZword” of your own choosing.",
+          fbBtn: "View original Facebook post ↗",
+          organizer: "Exclusive Organizer in Vietnam: FPT University",
+          cardBadge: "OFFICIAL POST",
+          introTitle: "About the Challenge",
+          introDesc: '“What’s your BUZZword?” is a media challenge at FIRST® Tech Challenge Vietnam 2026 - 2027, where each team tells their story through a keyword, or “BUZZword,” of their own choosing. More than a contest, this is your chance to showcase your team’s individual colors, team spirit and creative personality on the road to the robotics arena.',
+          howTitle: "How to Participate",
+          howDesc: 'Each team submits <strong>one video</strong> (<strong>maximum 120 seconds</strong>, <strong>16:9 aspect ratio</strong>). In the video, introduce your team in your own way, using the “BUZZword” your team has chosen as the central theme.',
+          timeEyebrow: "Schedule",
+          timeTitle: "Key Dates",
+          timeline: [
+            { date: "07.12.2026", title: "Registration opens", desc: "Submission portal officially opens for “What’s your BUZZword?”." },
+            { date: "31.12.2026", title: "Registration closes", desc: "Submission deadline: <strong>20:00 on 31.12.2026</strong>." },
+            { date: "02.01 – 09.01.2027", title: "Fanpage voting", desc: "From <strong>19:00 on 02.01.2027</strong> to <strong>19:00 on 09.01.2027</strong> on vn.ftc fanpage." },
+            { date: "11.01.2027", title: "Winners announced", desc: "Announcement of the 02 winning teams with the most loved videos." }
+          ],
+          prizeEyebrow: "Awards",
+          prizeTitle: "Prizes",
+          prizeDesc: "The <strong>02 teams with the most loved videos</strong> will receive exclusive gifts from FIRST® Tech Challenge Vietnam 2026 - 2027!",
+          backBottom: "← Back to FTC Vietnam Home"
+        }
+      };
+
+      let lang = localStorage.getItem("ftc_lang") || "vi";
+      const $ = (s) => document.querySelector(s);
+
+      function render() {
+        const c = COPY[lang];
+        document.documentElement.lang = lang;
+        $("#mc-lang-btn").textContent = lang === "vi" ? "🇻🇳 VI" : "🇬🇧 EN";
+        $("#mc-banner-text").textContent = c.bannerText;
+        $("#mc-banner-link").textContent = c.bannerLink;
+        $("#mc-back-btn").textContent = c.backBtn;
+        $("#mc-nav-submit").textContent = c.submitBtn;
+        $("#mc-submit-hero").textContent = c.submitBtn;
+        $("#mc-submit-bottom").textContent = c.submitBtn;
+        $("#mc-pill").textContent = c.pill;
+        $("#mc-hero-sub").textContent = c.heroSub;
+        $("#mc-fb-btn").textContent = c.fbBtn;
+        $("#mc-organizer").textContent = c.organizer;
+        $("#mc-card-badge").textContent = c.cardBadge;
+        $("#sec-intro-title").textContent = c.introTitle;
+        $("#sec-intro-desc").textContent = c.introDesc;
+        $("#sec-how-title").textContent = c.howTitle;
+        $("#sec-how-desc").innerHTML = c.howDesc;
+        $("#sec-time-eyebrow").textContent = c.timeEyebrow;
+        $("#sec-time-title").textContent = c.timeTitle;
+        $("#mc-timeline").innerHTML = c.timeline
+          .map(
+            (item) => `
+            <article class="roadmap-step">
+              <span class="roadmap-date">${item.date}</span>
+              <h3 class="roadmap-title">${item.title}</h3>
+              <p class="roadmap-desc">${item.desc}</p>
+            </article>`
+          )
+          .join("");
+        $("#sec-prize-eyebrow").textContent = c.prizeEyebrow;
+        $("#sec-prize-title").textContent = c.prizeTitle;
+        $("#sec-prize-desc").innerHTML = c.prizeDesc;
+        $("#mc-back-bottom").textContent = c.backBottom;
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        render();
+        $("#mc-lang-btn").addEventListener("click", () => {
+          lang = lang === "vi" ? "en" : "vi";
+          localStorage.setItem("ftc_lang", lang);
+          render();
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
