@@ -20,7 +20,7 @@ window.FTC_DATA = {
 
   i18n: {
     vi: {
-      bannerText: "Mùa giải 2026–2027: BIOBUZZ™ chính thức khởi động tại Việt Nam!",
+      bannerText: "Mùa giải 2026–2027: FIRST CANOPY với thử thách BIOBUZZ™ chính thức khởi động tại Việt Nam!",
       bannerLink: "Theo dõi Fanpage vn.ftc →",
       brandTitle: "FIRST® Tech Challenge",
       brandSub: "Vietnam 2026–2027",
@@ -174,7 +174,7 @@ window.FTC_DATA = {
     },
 
     en: {
-      bannerText: "2026–2027 Season: BIOBUZZ™ is kicking off in Vietnam!",
+      bannerText: "2026–2027 Season: FIRST CANOPY featuring BIOBUZZ™ is kicking off in Vietnam!",
       bannerLink: "Follow vn.ftc Fanpage →",
       brandTitle: "FIRST® Tech Challenge",
       brandSub: "Vietnam 2026–2027",
