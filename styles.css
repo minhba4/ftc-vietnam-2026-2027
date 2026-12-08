@@ -388,8 +388,8 @@ button {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.6vw, 2.85rem);
-  font-weight: 900;
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  font-weight: 700;
   line-height: 1.18;
   letter-spacing: -0.025em;
   margin-bottom: 18px;
