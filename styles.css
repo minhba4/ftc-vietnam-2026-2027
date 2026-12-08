@@ -742,6 +742,13 @@ button {
   background-color: var(--navy-950);
 }
 
+.video-reel-wrap {
+  max-width: 360px;
+  height: 640px;
+  padding-top: 0;
+  margin: 0 auto;
+}
+
 .video-embed-wrap iframe {
   position: absolute;
   inset: 0;
