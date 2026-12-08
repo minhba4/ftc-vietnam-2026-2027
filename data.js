@@ -51,7 +51,7 @@ window.FTC_DATA = {
       },
       stats: [
         { num: "12–18", label: "Độ tuổi tham gia (Lớp 7–12)" },
-        { num: "5–15", label: "Thành viên mỗi đội thi" },
+        { num: "3–15", label: "Thành viên mỗi đội thi" },
         { num: "12×12 ft", label: "Sân thi đấu liên minh đối kháng" },
         { num: "USA 🇺🇸", label: "Cơ hội tiến ra FIRST Championship" }
       ],
@@ -67,8 +67,8 @@ window.FTC_DATA = {
           },
           {
             icon: "🤝",
-            title: "Cooperative Competition",
-            desc: "Tinh thần hợp tác trong cạnh tranh (Coopertition®): sẵn sàng chia sẻ kinh nghiệm, hỗ trợ kỹ thuật cho đối thủ và phối hợp ăn ý trong liên minh 2v2."
+            title: "Coopertition®",
+            desc: "Tinh thần hợp tác trong cạnh tranh: sẵn sàng chia sẻ kinh nghiệm, hỗ trợ kỹ thuật cho đối thủ và phối hợp ăn ý trong liên minh 2v2."
           }
         ]
       },
@@ -114,10 +114,10 @@ window.FTC_DATA = {
         subtitle: "Các mốc thời gian dự kiến cho mùa giải FIRST Tech Challenge Vietnam 2026–2027.",
         steps: [
           { date: "09 / 2026", title: "Kickoff", desc: "Công bố chính thức thử thách BIOBUZZ™ toàn cầu & mở cổng đăng ký đội thi Việt Nam." },
-          { date: "11 / 2026", title: "Đóng đơn", desc: "Chốt danh sách đội thi chính thức tham gia mùa giải FTC Vietnam 2026–2027." },
+          { date: "12 / 2026", title: "Đóng đơn", desc: "Chốt danh sách đội thi chính thức tham gia mùa giải FTC Vietnam 2026–2027." },
           { date: "12/2026–01/2027", title: "Thử thách truyền thông", desc: "Các đội chia sẻ câu chuyện hành trình, sản phẩm sáng tạo và lan tỏa tinh thần STEM tới cộng đồng." },
           { date: "25–28/02/2027", title: "Regional Championship", desc: "FTC Vietnam Regional Championship — Tranh tài giành vé đại diện Việt Nam." },
-          { date: "04 / 2027", title: "FIRST Championship", desc: "Đội vô địch & đạt giải cao nhất tiến tới giải vô địch thế giới tại Hoa Kỳ." }
+          { date: "04–05 / 2027", title: "FIRST Championship", desc: "Đội vô địch & đạt giải cao nhất tiến tới giải vô địch thế giới tại Hoa Kỳ." }
         ]
       },
       start: {
@@ -125,15 +125,15 @@ window.FTC_DATA = {
         title: "Làm thế nào để lập một đội thi FTC?",
         subtitle: "Bạn không cần phải là kỹ sư chuyên nghiệp mới có thể bắt đầu — chỉ cần đam mê khám phá và tinh thần đồng đội.",
         steps: [
-          { title: "Tìm 1–2 Huấn luyện viên (Coach / Mentor)", desc: "Thầy cô giáo, phụ huynh hoặc sinh viên/kỹ sư có thể đồng hành định hướng an toàn và kết nối nguồn lực cho đội." },
-          { title: "Tập hợp đội hình 5–15 học sinh", desc: "Phân chia vai trò đa dạng: Cơ khí, Lập trình, Thiết kế, Truyền thông, Tài chính & Chiến thuật." },
+          { title: "Tìm 1 Huấn luyện viên (Coach / Mentor)", desc: "Thầy cô giáo, phụ huynh hoặc sinh viên/kỹ sư có thể đồng hành định hướng an toàn và kết nối nguồn lực cho đội." },
+          { title: "Tập hợp đội hình 3–15 học sinh", desc: "Phân chia vai trò đa dạng: Cơ khí, Lập trình, Thiết kế, Truyền thông, Tài chính & Chiến thuật." },
           { title: "Đăng ký & Chuẩn bị Bộ Kit Robot", desc: "Đăng ký mã số đội theo hướng dẫn của BTC FTC Vietnam và trang bị bộ điều khiển, khung nhôm, động cơ chuẩn FTC." },
           { title: "Lập sổ tay kỹ thuật & Cộng đồng", desc: "Ghi chép quá trình thiết kế (Engineering Portfolio) và chia sẻ STEM tới cộng đồng để tranh các giải thưởng phụ danh giá." }
         ],
         checklistTitle: "Checklist sẵn sàng cho đội mới",
         checklistItems: [
-          "Đã có ít nhất 2 Coach/Mentor đồng hành",
-          "Đủ từ 5–15 thành viên (lớp 7–12)",
+          "Đã có ít nhất 1 Coach/Mentor đồng hành",
+          "Đủ từ 3–15 thành viên (lớp 7–12)",
           "Có không gian làm việc & thử nghiệm cơ bản",
           "Đã theo dõi Fanpage facebook.com/vn.ftc",
           "Đã chuẩn bị laptop cài đặt FTC SDK (Java/Blocks)"
@@ -149,12 +149,6 @@ window.FTC_DATA = {
             desc: "Kênh cập nhật nhanh nhất về thể lệ đăng ký, workshop kỹ thuật, lịch thi đấu và kết quả giải đấu tại Việt Nam.",
             btn: "Mở Facebook vn.ftc ↗",
             url: "https://www.facebook.com/vn.ftc"
-          },
-          {
-            title: "Cổng thông tin FTC Vietnam",
-            desc: "Trang thông tin chính thức của Ban Tổ Chức FIRST Tech Challenge Vietnam tại Trường Đại học FPT.",
-            btn: "Truy cập ftc.io.vn ↗",
-            url: "https://ftc.io.vn"
           },
           {
             title: "FIRST Tech Challenge Vietnam Community",
@@ -211,7 +205,7 @@ window.FTC_DATA = {
       },
       stats: [
         { num: "12–18", label: "Student Ages (Grades 7–12)" },
-        { num: "5–15", label: "Team Members per Squad" },
+        { num: "3–15", label: "Team Members per Squad" },
         { num: "12×12 ft", label: "Head-to-Head Alliance Field" },
         { num: "USA 🇺🇸", label: "Pathway to FIRST Championship" }
       ],
@@ -227,8 +221,8 @@ window.FTC_DATA = {
           },
           {
             icon: "🤝",
-            title: "Cooperative Competition",
-            desc: "Coopertition® in action: sharing knowledge, helping rival teams solve technical challenges, and thriving together in 2v2 alliances."
+            title: "Coopertition®",
+            desc: "Sharing knowledge, helping rival teams solve technical challenges, and thriving together in 2v2 alliances."
           }
         ]
       },
@@ -274,10 +268,10 @@ window.FTC_DATA = {
         subtitle: "Estimated timeline for the FIRST Tech Challenge Vietnam 2026–2027 season.",
         steps: [
           { date: "09 / 2026", title: "Kickoff", desc: "Global BIOBUZZ™ game reveal & Vietnam team registration opens." },
-          { date: "11 / 2026", title: "Registration Closes", desc: "Finalizing the official roster of competing teams for FTC Vietnam 2026–2027." },
+          { date: "12 / 2026", title: "Registration Closes", desc: "Finalizing the official roster of competing teams for FTC Vietnam 2026–2027." },
           { date: "Dec 2026–Jan 2027", title: "Media Challenge", desc: "Teams share their journey, creative content, and STEM outreach stories with the community." },
           { date: "Feb 25–28, 2027", title: "Regional Championship", desc: "FTC Vietnam Regional Championship — competing to represent Vietnam." },
-          { date: "04 / 2027", title: "FIRST Championship", desc: "Top advancing teams represent Vietnam in the United States." }
+          { date: "04–05 / 2027", title: "FIRST Championship", desc: "Top advancing teams represent Vietnam in the United States." }
         ]
       },
       start: {
@@ -285,15 +279,15 @@ window.FTC_DATA = {
         title: "How to start an FTC team?",
         subtitle: "No prior robotics degree required — just curiosity, teamwork, and supportive mentors.",
         steps: [
-          { title: "Recruit 1–2 Adult Coaches / Mentors", desc: "Teachers, parents, or engineers guide safety, scheduling, and team growth." },
-          { title: "Form a Team of 5–15 Students", desc: "Share roles across mechanical, programming, CAD, outreach, and strategy." },
+          { title: "Recruit 1 Adult Coach / Mentor", desc: "A teacher, parent, or engineer guides safety, scheduling, and team growth." },
+          { title: "Form a Team of 3–15 Students", desc: "Share roles across mechanical, programming, CAD, outreach, and strategy." },
           { title: "Register & Acquire Your Robot Kit", desc: "Register through FTC Vietnam and prepare your standard FTC Control Hub & parts." },
           { title: "Document Your Engineering Portfolio", desc: "Track iterations and community STEM outreach to compete for judged awards." }
         ],
         checklistTitle: "Rookie Team Readiness Checklist",
         checklistItems: [
-          "At least 2 adult Coaches/Mentors committed",
-          "5–15 student members (Grades 7–12)",
+          "At least 1 adult Coach/Mentor committed",
+          "3–15 student members (Grades 7–12)",
           "Basic workspace for building & testing",
           "Following facebook.com/vn.ftc for updates",
           "Laptop ready for FTC SDK (Java/Blocks)"
@@ -309,12 +303,6 @@ window.FTC_DATA = {
             desc: "Fastest updates on team registration, technical workshops, match schedules, and results.",
             btn: "Open Facebook vn.ftc ↗",
             url: "https://www.facebook.com/vn.ftc"
-          },
-          {
-            title: "FTC Vietnam Portal",
-            desc: "Official tournament portal hosted by FPT University.",
-            btn: "Visit ftc.io.vn ↗",
-            url: "https://ftc.io.vn"
           },
           {
             title: "FIRST Tech Challenge Vietnam Community",
