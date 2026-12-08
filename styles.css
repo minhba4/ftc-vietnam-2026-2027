@@ -4,16 +4,21 @@
    ========================================================================== */
 
 :root {
-  /* Official FIRST® CANOPY™ & BIOBUZZ™ Palette */
+  /* Official FIRST® CANOPY™ Color Palette (Page 9) */
   --canopy-teal: #003947;
   --canopy-olive: #A1A470;
-  --biobuzz-clay: #B97064;
-  --canopy-mist: #7F92A5;
-  --biobuzz-sand: #EBDAB7;
+  --canopy-red: #B97064;
+  --canopy-slate: #7F92A5;
+  --canopy-sand: #EBDAB7;
   --ink-black: #000000;
   --white: #FFFFFF;
 
-  /* Semantic Tokens mapped strictly to the 6 palette colors */
+  /* Official BIOBUZZ™ presented by RTX Color Palette (Page 15) */
+  --biobuzz-cream: #EEE9A5;
+  --biobuzz-ochre: #BBA13E;
+  --biobuzz-yellow: #F7E326;
+
+  /* Semantic Tokens */
   --first-blue: var(--canopy-teal);
   --first-blue-dark: var(--canopy-teal);
   --first-black: var(--ink-black);
@@ -22,18 +27,18 @@
   --canopy-forest: var(--canopy-teal);
   --canopy-emerald: var(--canopy-olive);
 
-  --ftc-orange: var(--biobuzz-clay);
+  --ftc-orange: var(--canopy-red);
   --ftc-orange-hover: #A45D52;
-  --biobuzz-emerald: var(--canopy-olive);
-  --biobuzz-gold: var(--biobuzz-clay);
-  --biobuzz-honey: var(--biobuzz-sand);
+  --biobuzz-emerald: var(--biobuzz-ochre);
+  --biobuzz-gold: var(--biobuzz-ochre);
+  --biobuzz-honey: var(--biobuzz-yellow);
 
   --navy-950: var(--canopy-teal);
   --navy-900: var(--canopy-teal);
   --navy-800: #064656;
   --slate-700: var(--ink-black);
   --slate-600: #2C464F;
-  --slate-500: var(--canopy-mist);
+  --slate-500: var(--canopy-slate);
   --slate-200: #DCD6C8;
   --slate-100: #F4EFE3;
   --slate-50: #FAF7F0;
@@ -43,8 +48,9 @@
   --radius-lg: 24px;
   --radius-pill: 9999px;
 
-  --font-display: 'Roboto Condensed', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Official Typography (Page 11): ROBOTO Family */
+  --font-display: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --max-width: 1160px;
   --nav-height: 74px;
@@ -93,10 +99,10 @@ button {
 
 /* Announcement Bar */
 .top-banner {
-  background: linear-gradient(90deg, var(--canopy-teal), #064656, var(--biobuzz-clay));
-  color: var(--white);
+  background-color: var(--canopy-teal);
+  color: var(--canopy-sand);
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 700;
   text-align: center;
   padding: 9px 16px;
 }
@@ -104,7 +110,7 @@ button {
 .top-banner a {
   text-decoration: underline;
   margin-left: 8px;
-  color: var(--biobuzz-sand);
+  color: var(--biobuzz-yellow);
 }
 
 /* Navbar */
@@ -260,7 +266,7 @@ button {
 }
 
 .btn-primary {
-  background-color: var(--biobuzz-clay);
+  background-color: var(--canopy-red);
   color: var(--white);
   box-shadow: 0 8px 20px rgba(185, 112, 100, 0.28);
 }
@@ -367,10 +373,10 @@ button {
   gap: 8px;
   padding: 6px 14px;
   border-radius: var(--radius-pill);
-  background-color: var(--biobuzz-sand);
+  background-color: var(--biobuzz-cream);
   color: var(--ink-black);
   font-size: 0.8125rem;
-  font-weight: 800;
+  font-weight: 900;
   letter-spacing: 0.04em;
   margin-bottom: 18px;
 }
@@ -416,12 +422,12 @@ button {
 
 /* Season Visual Card */
 .season-card {
-  background: linear-gradient(155deg, var(--canopy-teal) 0%, #064656 100%);
+  background-color: var(--canopy-teal);
   color: var(--white);
   border-radius: var(--radius-lg);
   padding: 28px;
   box-shadow: 0 24px 48px rgba(0, 57, 71, 0.26);
-  border: 1px solid rgba(235, 218, 183, 0.3);
+  border: 2px solid var(--biobuzz-ochre);
   position: relative;
   overflow: hidden;
 }
@@ -435,13 +441,13 @@ button {
 
 .season-badge {
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   padding: 5px 12px;
   border-radius: var(--radius-pill);
-  background-color: rgba(235, 218, 183, 0.22);
-  color: var(--biobuzz-sand);
+  background-color: var(--biobuzz-cream);
+  color: var(--ink-black);
 }
 
 .season-emblem {
@@ -714,10 +720,10 @@ button {
 .roadmap-date {
   display: inline-block;
   font-size: 0.78rem;
-  font-weight: 800;
+  font-weight: 900;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background-color: var(--biobuzz-sand);
+  background-color: var(--canopy-sand);
   color: var(--ink-black);
   margin-bottom: 12px;
 }

@@ -32,7 +32,7 @@ window.FTC_DATA = {
         community: "Tài liệu & Cộng đồng"
       },
       hero: {
-        pill: "MÙA GIẢI 2026–2027 • THỬ THÁCH BIOBUZZ™",
+        pill: "FIRST® CANOPY™ 2026–2027 • THỬ THÁCH BIOBUZZ™",
         titleStart: "Thiết kế. Lập trình. Bứt phá cùng ",
         titleBlue: "FIRST® Tech Challenge",
         titleOrange: " Vietnam",
@@ -73,7 +73,7 @@ window.FTC_DATA = {
       },
       season: {
         eyebrow: "Mùa giải 2026–2027",
-        title: "Thử thách BIOBUZZ™ — Bảo vệ đa dạng sinh học",
+        title: "Thử thách BIOBUZZ™ presented by RTX — Bảo vệ đa dạng sinh học",
         subtitle: "Lấy cảm hứng từ vai trò của các loài thụ phấn và hệ sinh thái tự nhiên, robot sẽ thực hiện các nhiệm vụ thu thập phấn hoa, mật hoa và cân bằng sinh thái trên sân đấu 12×12 ft.",
         tabs: [
           {
