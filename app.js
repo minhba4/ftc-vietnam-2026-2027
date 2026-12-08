@@ -13,24 +13,6 @@
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => document.querySelectorAll(s);
 
-  function showToast(msg) {
-    const el = $("#toast");
-    el.textContent = msg;
-    el.classList.add("show");
-    clearTimeout(el._t);
-    el._t = setTimeout(() => el.classList.remove("show"), 3000);
-  }
-
-  function openModal() {
-    $("#register-modal").classList.add("open");
-    $("#register-modal").setAttribute("aria-hidden", "false");
-  }
-
-  function closeModal() {
-    $("#register-modal").classList.remove("open");
-    $("#register-modal").setAttribute("aria-hidden", "true");
-  }
-
   function toggleDrawer(force) {
     const drawer = $("#mobile-drawer");
     const next = typeof force === "boolean" ? force : !drawer.classList.contains("open");
@@ -114,7 +96,6 @@
     $("#brand-title").textContent = t.brandTitle;
     $("#brand-sub").textContent = t.brandSub;
     $("#lang-btn").textContent = lang === "vi" ? "🇻🇳 VI" : "🇬🇧 EN";
-    $("#nav-register-btn").textContent = t.nav.registerBtn;
 
     const navItems = [
       { href: "#overview", label: t.nav.overview },
@@ -129,14 +110,9 @@
       .join("");
 
     $("#mobile-drawer").innerHTML =
-      navItems.map((i) => `<a href="${i.href}" class="drawer-item">${i.label}</a>`).join("") +
-      `<button type="button" class="btn btn-primary" id="drawer-reg-btn" style="margin-top: 12px;">${t.nav.registerBtn}</button>`;
+      navItems.map((i) => `<a href="${i.href}" class="drawer-item">${i.label}</a>`).join("");
 
     $$(".drawer-item").forEach((el) => el.addEventListener("click", () => toggleDrawer(false)));
-    $("#drawer-reg-btn").addEventListener("click", () => {
-      toggleDrawer(false);
-      openModal();
-    });
 
     // Hero
     $("#hero-pill").textContent = t.hero.pill;
@@ -255,19 +231,6 @@
       )
       .join("");
 
-    // Modal
-    $("#modal-title").textContent = t.modal.title;
-    $("#modal-sub").textContent = t.modal.sub;
-    $("#label-team").textContent = t.modal.teamLabel;
-    $("#reg-team").placeholder = t.modal.teamPlaceholder;
-    $("#label-role").textContent = t.modal.roleLabel;
-    $("#reg-role").innerHTML = t.modal.roles.map((r) => `<option>${r}</option>`).join("");
-    $("#label-email").textContent = t.modal.emailLabel;
-    $("#reg-email").placeholder = t.modal.emailPlaceholder;
-    $("#label-note").textContent = t.modal.noteLabel;
-    $("#reg-note").placeholder = t.modal.notePlaceholder;
-    $("#modal-submit").textContent = t.modal.submit;
-
     // Footer
     $("#footer-copy").textContent = t.footer.copy;
     $("#footer-fanpage").textContent = t.footer.fanpage;
@@ -288,23 +251,9 @@
     });
 
     $("#mobile-btn").addEventListener("click", () => toggleDrawer());
-    $("#nav-register-btn").addEventListener("click", openModal);
-    $("#hero-cta-primary").addEventListener("click", openModal);
-    $("#modal-close").addEventListener("click", closeModal);
-    $("#register-modal").addEventListener("click", (e) => {
-      if (e.target.id === "register-modal") closeModal();
-    });
-
-    $("#register-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      closeModal();
-      e.target.reset();
-      showToast(DATA.i18n[lang].modal.toast);
-    });
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        closeModal();
         toggleDrawer(false);
       }
     });

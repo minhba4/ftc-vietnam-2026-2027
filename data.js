@@ -11,7 +11,9 @@ window.FTC_DATA = {
     communityGroup: "https://www.facebook.com/groups/ftcvncommunity",
     firstOfficial: "https://www.firstinspires.org/programs/ftc/",
     ftcDocs: "https://ftc-docs.firstinspires.org/",
-    ftcVietnamPortal: "https://ftc.io.vn"
+    ftcVietnamPortal: "https://ftc.io.vn",
+    seasonTrailer: "https://www.facebook.com/share/v/1ELhE9mDWD/",
+    gameExplainerVideo: "https://www.facebook.com/share/v/1AP88M319D/"
   },
   // Mục tiêu đếm ngược: Regional Championship FTC Vietnam 2026–2027 (25–28/02/2027)
   countdownTargetISO: "2027-02-25T08:00:00+07:00",
@@ -24,20 +26,19 @@ window.FTC_DATA = {
       brandSub: "Vietnam 2026–2027",
       nav: {
         overview: "Tổng quan",
-        season: "Mùa giải BIOBUZZ™",
+        season: "Thử thách BIOBUZZ™",
         roadmap: "Lộ trình",
-        start: "Tham gia",
-        community: "Tài liệu & Cộng đồng",
-        registerBtn: "Đăng ký đội thi"
+        start: "Hướng dẫn",
+        community: "Tài liệu & Cộng đồng"
       },
       hero: {
-        pill: "MÙA GIẢI 2026–2027 • CHỦ ĐỀ BIOBUZZ™",
+        pill: "MÙA GIẢI 2026–2027 • THỬ THÁCH BIOBUZZ™",
         titleStart: "Thiết kế. Lập trình. Bứt phá cùng ",
         titleBlue: "FIRST® Tech Challenge",
         titleOrange: " Vietnam",
-        desc: "Giải đấu Robotics chuẩn quốc tế dành cho học sinh lớp 7–12 (12–18 tuổi) do Đại học FPT được FIRST® (Hoa Kỳ) ủy quyền tổ chức độc quyền tại Việt Nam. Nơi các đội thi tự chế tạo robot, lập trình chiến thuật và lan tỏa tinh thần STEM.",
-        ctaPrimary: "Đăng ký đội thi 2026–2027",
-        ctaSecondary: "Khám phá mùa giải BIOBUZZ™",
+        desc: "Giải đấu Robotics chuẩn quốc tế dành cho học sinh lớp 7–12 (12–18 tuổi) do Trường Đại học FPT được FIRST® (Hoa Kỳ) ủy quyền tổ chức độc quyền tại Việt Nam. Nơi các đội thi tự chế tạo robot, lập trình chiến thuật và lan tỏa tinh thần STEM.",
+        ctaPrimary: "▶ Xem Trailer mùa giải ↗",
+        ctaSecondary: "Khám phá thử thách BIOBUZZ™",
         organizer: "Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)",
         cardBadge: "2026–2027 SEASON",
         emblemTitle: "BIOBUZZ™",
@@ -59,16 +60,6 @@ window.FTC_DATA = {
         subtitle: "Tại FIRST Tech Challenge, học sinh không chỉ lắp ráp cơ khí mà còn rèn luyện tư duy kỹ thuật, quản trị dự án, thiết kế thương hiệu và kết nối cộng đồng.",
         pillars: [
           {
-            icon: "⚙️",
-            title: "Cơ khí & Thiết kế CAD",
-            desc: "Thiết kế 3D trên phần mềm CAD, gia công và lắp ráp robot từ bộ Kit tiêu chuẩn có thể tái sử dụng qua nhiều mùa giải."
-          },
-          {
-            icon: "💻",
-            title: "Lập trình & Tự hành",
-            desc: "Lập trình robot bằng Java hoặc Blocks, tích hợp cảm biến, camera nhận diện và tối ưu hóa chế độ tự hành (Autonomous)."
-          },
-          {
             icon: "🌟",
             title: "Gracious Professionalism®",
             desc: "Cạnh tranh hết mình với chất lượng cao nhất, nhưng luôn giữ thái độ tôn trọng, tử tế và đề cao giá trị nhân văn với mọi đội thi."
@@ -82,7 +73,7 @@ window.FTC_DATA = {
       },
       season: {
         eyebrow: "Mùa giải 2026–2027",
-        title: "Chủ đề BIOBUZZ™ — Bảo vệ đa dạng sinh học",
+        title: "Thử thách BIOBUZZ™ — Bảo vệ đa dạng sinh học",
         subtitle: "Lấy cảm hứng từ vai trò của các loài thụ phấn và hệ sinh thái tự nhiên, robot sẽ thực hiện các nhiệm vụ thu thập phấn hoa, mật hoa và cân bằng sinh thái trên sân đấu 12×12 ft.",
         tabs: [
           {
@@ -110,6 +101,7 @@ window.FTC_DATA = {
         ],
         docsTitle: "Tài nguyên chính thức mùa giải",
         docs: [
+          { title: "Video giải thích luật chơi BIOBUZZ™", sub: "Xem video hướng dẫn chi tiết luật thi đấu trên Facebook", url: "https://www.facebook.com/share/v/1AP88M319D/" },
           { title: "FTC Official Program Hub", sub: "firstinspires.org/programs/ftc", url: "https://www.firstinspires.org/programs/ftc/" },
           { title: "FTC Docs & SDK (Java / Blocks)", sub: "ftc-docs.firstinspires.org", url: "https://ftc-docs.firstinspires.org/" },
           { title: "Fanpage FIRST Tech Challenge Vietnam", sub: "facebook.com/vn.ftc — Tin tức & Lịch thi đấu", url: "https://www.facebook.com/vn.ftc" }
@@ -120,7 +112,7 @@ window.FTC_DATA = {
         title: "Hành trình chinh phục đấu trường quốc tế",
         subtitle: "Các mốc thời gian dự kiến cho mùa giải FIRST Tech Challenge Vietnam 2026–2027.",
         steps: [
-          { date: "09 / 2026", title: "Kickoff", desc: "Công bố chính thức chủ đề BIOBUZZ™ toàn cầu & mở cổng đăng ký đội thi Việt Nam." },
+          { date: "09 / 2026", title: "Kickoff", desc: "Công bố chính thức thử thách BIOBUZZ™ toàn cầu & mở cổng đăng ký đội thi Việt Nam." },
           { date: "11 / 2026", title: "Đóng đơn", desc: "Chốt danh sách đội thi chính thức tham gia mùa giải FTC Vietnam 2026–2027." },
           { date: "12/2026–01/2027", title: "Thử thách truyền thông", desc: "Các đội chia sẻ câu chuyện hành trình, sản phẩm sáng tạo và lan tỏa tinh thần STEM tới cộng đồng." },
           { date: "25–28/02/2027", title: "Regional Championship", desc: "FTC Vietnam Regional Championship — Tranh tài giành vé đại diện Việt Nam." },
@@ -159,7 +151,7 @@ window.FTC_DATA = {
           },
           {
             title: "Cổng thông tin FTC Vietnam",
-            desc: "Trang thông tin chính thức của Ban Tổ Chức FIRST Tech Challenge Vietnam tại Đại học FPT.",
+            desc: "Trang thông tin chính thức của Ban Tổ Chức FIRST Tech Challenge Vietnam tại Trường Đại học FPT.",
             btn: "Truy cập ftc.io.vn ↗",
             url: "https://ftc.io.vn"
           },
@@ -177,22 +169,8 @@ window.FTC_DATA = {
           }
         ]
       },
-      modal: {
-        title: "Đăng ký nhận thông tin đội thi 2026–2027",
-        sub: "Để lại thông tin để nhận hướng dẫn lập đội và lịch Kickoff mùa giải BIOBUZZ™ (Biểu mẫu demo).",
-        teamLabel: "Tên đội / Trường học",
-        teamPlaceholder: "VD: GreenBots - THPT Chuyên...",
-        roleLabel: "Vai trò của bạn",
-        roles: ["Học sinh / Đội trưởng", "Giáo viên / Coach", "Phụ huynh / Mentor", "Tình nguyện viên"],
-        emailLabel: "Email liên hệ",
-        emailPlaceholder: "coach@school.edu.vn",
-        noteLabel: "Ghi chú thêm",
-        notePlaceholder: "Số lượng thành viên dự kiến hoặc câu hỏi của bạn...",
-        submit: "Gửi đăng ký",
-        toast: "Đã ghi nhận thông tin đăng ký đội thi! Theo dõi thêm tại facebook.com/vn.ftc."
-      },
       footer: {
-        copy: "© 2026 FIRST® Tech Challenge Vietnam (Mùa giải BIOBUZZ™ 2026–2027). Giao diện tham khảo firstinspires.org/programs/ftc & facebook.com/vn.ftc.",
+        copy: "© 2026 FIRST® Tech Challenge Vietnam (Thử thách BIOBUZZ™ 2026–2027). Tổ chức bởi Trường Đại học FPT.",
         fanpage: "Fanpage vn.ftc",
         communityGroup: "Community Group",
         official: "FIRST® Official",
@@ -207,20 +185,19 @@ window.FTC_DATA = {
       brandSub: "Vietnam 2026–2027",
       nav: {
         overview: "Overview",
-        season: "BIOBUZZ™ Season",
+        season: "BIOBUZZ™ Challenge",
         roadmap: "Roadmap",
-        start: "Get Started",
-        community: "Resources",
-        registerBtn: "Register Team"
+        start: "Guide",
+        community: "Resources"
       },
       hero: {
-        pill: "2026–2027 SEASON • BIOBUZZ™",
+        pill: "2026–2027 SEASON • BIOBUZZ™ CHALLENGE",
         titleStart: "Design. Code. Compete with ",
         titleBlue: "FIRST® Tech Challenge",
         titleOrange: " Vietnam",
         desc: "An international robotics competition for students in Grades 7–12 (ages 12–18), exclusively organized in Vietnam by FPT University under FIRST® (USA). Build competition robots, code autonomous strategies, and grow beyond STEM.",
-        ctaPrimary: "Register 2026–2027 Team",
-        ctaSecondary: "Explore BIOBUZZ™ Game",
+        ctaPrimary: "▶ Watch Season Trailer ↗",
+        ctaSecondary: "Explore BIOBUZZ™ Challenge",
         organizer: "Exclusive Organizer in Vietnam: FPT University",
         cardBadge: "2026–2027 SEASON",
         emblemTitle: "BIOBUZZ™",
@@ -242,16 +219,6 @@ window.FTC_DATA = {
         subtitle: "FIRST Tech Challenge empowers students to master engineering, coding, business planning, branding, and community outreach.",
         pillars: [
           {
-            icon: "⚙️",
-            title: "Engineering & CAD",
-            desc: "Design 3D mechanisms in CAD and assemble robots using a reusable standard aluminum & electronics kit."
-          },
-          {
-            icon: "💻",
-            title: "Programming & AI Vision",
-            desc: "Program in Java or Blocks, integrate sensors and AprilTag vision, and optimize Autonomous routines."
-          },
-          {
             icon: "🌟",
             title: "Gracious Professionalism®",
             desc: "Doing high-quality work and competing fiercely while treating every participant with respect, kindness, and empathy."
@@ -265,7 +232,7 @@ window.FTC_DATA = {
       },
       season: {
         eyebrow: "2026–2027 Season",
-        title: "BIOBUZZ™ — Biodiversity Conservation",
+        title: "BIOBUZZ™ Challenge — Biodiversity Conservation",
         subtitle: "Inspired by pollinators and thriving ecosystems, robots collect and score pollen & nectar elements on a 12×12 ft field.",
         tabs: [
           {
@@ -293,6 +260,7 @@ window.FTC_DATA = {
         ],
         docsTitle: "Official Season Resources",
         docs: [
+          { title: "BIOBUZZ™ Game Explainer Video", sub: "Watch the official game rules walkthrough on Facebook", url: "https://www.facebook.com/share/v/1AP88M319D/" },
           { title: "FTC Official Program Hub", sub: "firstinspires.org/programs/ftc", url: "https://www.firstinspires.org/programs/ftc/" },
           { title: "FTC Docs & SDK (Java / Blocks)", sub: "ftc-docs.firstinspires.org", url: "https://ftc-docs.firstinspires.org/" },
           { title: "FIRST Tech Challenge Vietnam Fanpage", sub: "facebook.com/vn.ftc — News & Schedules", url: "https://www.facebook.com/vn.ftc" }
@@ -360,22 +328,8 @@ window.FTC_DATA = {
           }
         ]
       },
-      modal: {
-        title: "2026–2027 Team Interest Form",
-        sub: "Leave your details to receive team-building guides and BIOBUZZ™ Kickoff updates (demo form).",
-        teamLabel: "Team / School Name",
-        teamPlaceholder: "e.g., GreenBots - High School...",
-        roleLabel: "Your Role",
-        roles: ["Student / Team Captain", "Teacher / Coach", "Parent / Mentor", "Volunteer"],
-        emailLabel: "Contact Email",
-        emailPlaceholder: "coach@school.edu.vn",
-        noteLabel: "Notes",
-        notePlaceholder: "Estimated team size or any questions...",
-        submit: "Submit Interest",
-        toast: "Interest recorded! Follow facebook.com/vn.ftc for official updates."
-      },
       footer: {
-        copy: "© 2026 FIRST® Tech Challenge Vietnam (BIOBUZZ™ 2026–2027). Inspired by firstinspires.org/programs/ftc & facebook.com/vn.ftc.",
+        copy: "© 2026 FIRST® Tech Challenge Vietnam (BIOBUZZ™ Challenge 2026–2027). Organized by FPT University.",
         fanpage: "Fanpage vn.ftc",
         communityGroup: "Community Group",
         official: "FIRST® Official",
