@@ -70,6 +70,7 @@ html {
 
 body {
   font-family: var(--font-sans);
+  font-weight: 300;
   background-color: var(--slate-50);
   color: var(--navy-900);
   line-height: 1.65;
@@ -102,7 +103,7 @@ button {
   background-color: var(--canopy-teal);
   color: var(--canopy-sand);
   font-size: 0.85rem;
-  font-weight: 700;
+  font-weight: 400;
   text-align: center;
   padding: 9px 16px;
 }
@@ -161,14 +162,14 @@ button {
 
 .brand-title {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1rem;
   color: var(--navy-900);
 }
 
 .brand-sub {
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 500;
   background-color: var(--canopy-sand);
   color: var(--canopy-teal);
   padding: 2px 7px;
@@ -188,7 +189,7 @@ button {
 
 .nav-links a {
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--slate-600);
   transition: color var(--transition);
 }
@@ -260,7 +261,7 @@ button {
   gap: 8px;
   padding: 12px 22px;
   border-radius: var(--radius-pill);
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.9375rem;
   transition: all var(--transition);
 }
@@ -327,7 +328,7 @@ button {
   align-items: center;
   gap: 8px;
   font-size: 0.8rem;
-  font-weight: 800;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--canopy-teal);
@@ -345,7 +346,7 @@ button {
 .section-title {
   font-family: var(--font-display);
   font-size: clamp(1.9rem, 3.8vw, 2.65rem);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.02em;
   margin-bottom: 12px;
@@ -381,7 +382,7 @@ button {
   background-color: var(--biobuzz-cream);
   color: var(--ink-black);
   font-size: 0.8125rem;
-  font-weight: 900;
+  font-weight: 500;
   letter-spacing: 0.04em;
   margin-bottom: 18px;
 }
@@ -389,9 +390,9 @@ button {
 .hero-title {
   font-family: var(--font-display);
   font-size: clamp(2.1rem, 3.8vw, 3rem);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.18;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
   margin-bottom: 18px;
 }
 
@@ -461,7 +462,7 @@ button {
 
 .season-badge {
   font-size: 0.75rem;
-  font-weight: 900;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   padding: 5px 12px;
@@ -480,7 +481,7 @@ button {
 .emblem-title {
   font-family: var(--font-display);
   font-size: 2rem;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.02em;
 }
@@ -524,7 +525,7 @@ button {
 .cd-num {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--white);
 }
 
@@ -560,7 +561,7 @@ button {
 .stat-num {
   font-family: var(--font-display);
   font-size: 1.85rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--canopy-deep);
   margin-bottom: 4px;
 }
@@ -568,7 +569,7 @@ button {
 .stat-label {
   font-size: 0.875rem;
   color: var(--slate-600);
-  font-weight: 500;
+  font-weight: 300;
 }
 
 /* Pillars / Overview */
@@ -605,7 +606,7 @@ button {
 .pillar-title {
   font-family: var(--font-display);
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: 500;
   margin-bottom: 8px;
 }
 
@@ -646,7 +647,7 @@ button {
   padding: 9px 18px;
   border-radius: var(--radius-pill);
   font-size: 0.875rem;
-  font-weight: 700;
+  font-weight: 500;
   background-color: var(--navy-800);
   color: #CBD5E1;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -740,7 +741,7 @@ button {
 .roadmap-date {
   display: inline-block;
   font-size: 0.78rem;
-  font-weight: 900;
+  font-weight: 500;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
   background-color: var(--canopy-sand);
@@ -793,7 +794,7 @@ button {
 .roadmap-title {
   font-family: var(--font-display);
   font-size: 1.05rem;
-  font-weight: 700;
+  font-weight: 500;
   margin-bottom: 8px;
 }
 
@@ -844,7 +845,7 @@ button {
 }
 
 .step-title {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1.05rem;
   margin-bottom: 4px;
 }
