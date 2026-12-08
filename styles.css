@@ -132,7 +132,7 @@ button {
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--first-blue), var(--ftc-orange));
+  background: linear-gradient(135deg, var(--canopy-deep), var(--canopy-emerald));
   color: var(--white);
   font-family: var(--font-display);
   font-weight: 700;
@@ -176,7 +176,7 @@ button {
 }
 
 .nav-links a:hover {
-  color: var(--first-blue);
+  color: var(--canopy-teal);
 }
 
 .nav-actions {
@@ -196,7 +196,7 @@ button {
 }
 
 .lang-btn:hover {
-  border-color: var(--first-blue);
+  border-color: var(--canopy-teal);
 }
 
 .mobile-btn {
@@ -264,12 +264,12 @@ button {
 }
 
 .btn-blue {
-  background-color: var(--first-blue);
+  background-color: var(--canopy-deep);
   color: var(--white);
 }
 
 .btn-blue:hover {
-  background-color: var(--first-blue-dark);
+  background-color: var(--canopy-forest);
   transform: translateY(-2px);
 }
 
@@ -280,8 +280,8 @@ button {
 }
 
 .btn-outline:hover {
-  border-color: var(--first-blue);
-  color: var(--first-blue);
+  border-color: var(--canopy-teal);
+  color: var(--canopy-teal);
 }
 
 .btn-outline-light {
@@ -312,7 +312,7 @@ button {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--first-blue);
+  color: var(--canopy-teal);
   margin-bottom: 10px;
 }
 
@@ -320,7 +320,7 @@ button {
   content: "";
   width: 18px;
   height: 3px;
-  background-color: var(--ftc-orange);
+  background-color: var(--biobuzz-gold);
   border-radius: 2px;
 }
 
@@ -340,8 +340,8 @@ button {
 
 /* Hero Section */
 .hero {
-  background: radial-gradient(circle at top right, rgba(0, 102, 179, 0.09), transparent 50%),
-              radial-gradient(circle at bottom left, rgba(245, 126, 37, 0.08), transparent 45%),
+  background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.12), transparent 50%),
+              radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.1), transparent 45%),
               var(--white);
   padding: 64px 0 72px;
   border-bottom: 1px solid var(--slate-200);
@@ -378,7 +378,7 @@ button {
 }
 
 .hero-title .accent {
-  color: var(--first-blue);
+  color: var(--canopy-teal);
 }
 
 .hero-title .orange {
@@ -528,7 +528,7 @@ button {
   font-family: var(--font-display);
   font-size: 1.85rem;
   font-weight: 700;
-  color: var(--first-blue);
+  color: var(--canopy-deep);
   margin-bottom: 4px;
 }
 
@@ -562,7 +562,7 @@ button {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background-color: rgba(0, 102, 179, 0.1);
+  background-color: rgba(16, 185, 129, 0.12);
   display: grid;
   place-items: center;
   font-size: 1.5rem;
@@ -710,8 +710,8 @@ button {
   font-weight: 800;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background-color: rgba(0, 102, 179, 0.1);
-  color: var(--first-blue);
+  background-color: rgba(16, 185, 129, 0.14);
+  color: var(--canopy-deep);
   margin-bottom: 12px;
 }
 
@@ -760,7 +760,7 @@ button {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background-color: var(--first-blue);
+  background-color: var(--canopy-deep);
   color: var(--white);
   font-family: var(--font-display);
   font-weight: 700;
@@ -795,7 +795,7 @@ button {
 .checklist-progress {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--first-blue);
+  color: var(--canopy-teal);
   margin-bottom: 16px;
 }
 
@@ -818,7 +818,7 @@ button {
 
 .check-row input {
   margin-top: 3px;
-  accent-color: var(--first-blue);
+  accent-color: var(--canopy-teal);
   width: 16px;
   height: 16px;
 }
