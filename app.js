@@ -116,6 +116,7 @@
 
     // Hero
     $("#hero-pill").textContent = t.hero.pill;
+    $("#hero-title-line1").textContent = t.hero.titleLine1;
     $("#hero-title-start").textContent = t.hero.titleStart;
     $("#hero-title-blue").textContent = t.hero.titleBlue;
     $("#hero-title-orange").textContent = t.hero.titleOrange;
