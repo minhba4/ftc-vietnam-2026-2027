@@ -34,8 +34,8 @@ window.FTC_DATA = {
       hero: {
         pill: "FIRST® CANOPY™ 2026–2027 • THỬ THÁCH BIOBUZZ™",
         titleStart: "Thiết kế. Lập trình. Bứt phá cùng ",
-        titleBlue: "FIRST® Tech Challenge",
-        titleOrange: " Vietnam",
+        titleBlue: "FIRST® Tech Challenge ",
+        titleOrange: "Vietnam",
         desc: "Giải đấu Robotics chuẩn quốc tế dành cho học sinh lớp 7–12 (12–18 tuổi) do Trường Đại học FPT được FIRST® (Hoa Kỳ) ủy quyền tổ chức độc quyền tại Việt Nam. Nơi các đội thi tự chế tạo robot, lập trình chiến thuật và lan tỏa tinh thần STEM.",
         ctaPrimary: "▶ Xem Trailer mùa giải ↗",
         ctaSecondary: "Khám phá thử thách BIOBUZZ™",
@@ -193,8 +193,8 @@ window.FTC_DATA = {
       hero: {
         pill: "2026–2027 SEASON • BIOBUZZ™ CHALLENGE",
         titleStart: "Design. Code. Compete with ",
-        titleBlue: "FIRST® Tech Challenge",
-        titleOrange: " Vietnam",
+        titleBlue: "FIRST® Tech Challenge ",
+        titleOrange: "Vietnam",
         desc: "An international robotics competition for students in Grades 7–12 (ages 12–18), exclusively organized in Vietnam by FPT University under FIRST® (USA). Build competition robots, code autonomous strategies, and grow beyond STEM.",
         ctaPrimary: "▶ Watch Season Trailer ↗",
         ctaSecondary: "Explore BIOBUZZ™ Challenge",

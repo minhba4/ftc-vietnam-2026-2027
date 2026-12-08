@@ -400,10 +400,12 @@ button {
 }
 
 .hero-title .orange {
+  display: inline-block;
   background-color: var(--canopy-sand);
   color: var(--canopy-teal);
-  padding: 0 10px;
-  border-radius: 8px;
+  padding: 3px 14px;
+  line-height: 1.08;
+  border-radius: 10px;
 }
 
 .hero-desc {
