@@ -242,7 +242,7 @@
       .join("");
 
     // Footer
-    $("#footer-copy").textContent = t.footer.copy;
+    $("#footer-copy").innerHTML = t.footer.copy;
     $("#footer-fanpage").textContent = t.footer.fanpage;
     $("#footer-community").textContent = t.footer.communityGroup;
     $("#footer-official").textContent = t.footer.official;
