@@ -123,7 +123,7 @@
     $("#hero-organizer").textContent = t.hero.organizer;
 
     $("#card-badge").textContent = t.hero.cardBadge;
-    $("#countdown-label").textContent = t.hero.countdownLabel;
+    $("#countdown-label").innerHTML = t.hero.countdownLabel;
     t.hero.cdUnits.forEach((u, i) => {
       $(`#cd-unit-${i}`).textContent = u;
     });

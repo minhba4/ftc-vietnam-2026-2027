@@ -44,7 +44,7 @@ window.FTC_DATA = {
         cardBadge: "MÙA GIẢI 2026–2027",
         emblemTitle: "BIOBUZZ™",
         emblemSub: "Đa dạng sinh học & Hệ sinh thái tương lai",
-        countdownLabel: "Đếm ngược tới Regional Championship (25–28/02/2027)",
+        countdownLabel: "Đếm ngược tới Regional Championship<br />(25–28/02/2027)",
         cdUnits: ["Ngày", "Giờ", "Phút", "Giây"],
         specLeft: "Sân đấu chuẩn: 12×12 ft",
         specRight: "Ngôn ngữ: Java / Blocks"
@@ -211,7 +211,7 @@ window.FTC_DATA = {
         cardBadge: "2026–2027 SEASON",
         emblemTitle: "BIOBUZZ™",
         emblemSub: "Biodiversity & Sustainable Ecosystems",
-        countdownLabel: "Countdown to Regional Championship (Feb 25–28, 2027)",
+        countdownLabel: "Countdown to Regional Championship<br />(Feb 25–28, 2027)",
         cdUnits: ["Days", "Hours", "Mins", "Secs"],
         specLeft: "Field Size: 12×12 ft",
         specRight: "Coding: Java / Blocks"
