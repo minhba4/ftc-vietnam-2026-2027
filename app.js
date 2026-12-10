@@ -93,8 +93,6 @@
     // Banner & Nav
     $("#banner-text").textContent = t.bannerText;
     $("#banner-link").textContent = t.bannerLink;
-    $("#brand-title").textContent = t.brandTitle;
-    $("#brand-sub").textContent = t.brandSub;
     $("#lang-btn").textContent = lang === "vi" ? "🇻🇳 VI" : "🇬🇧 EN";
 
     const navItems = [
