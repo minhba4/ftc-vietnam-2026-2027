@@ -174,9 +174,20 @@ button {
   color: var(--canopy-teal);
 }
 
+.brand-logo-img {
+  height: 42px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.brand-logo-fptu {
+  height: 44px;
+}
+
 @media (max-width: 520px) {
   .brand-sep,
-  .fptu-lockup {
+  .brand-logo-fptu {
     display: none;
   }
 }
