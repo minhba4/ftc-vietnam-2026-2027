@@ -37,7 +37,7 @@ window.FTC_DATA = {
         titleStart: "Bứt phá cùng",
         titleBlue: "FIRST® Tech Challenge ",
         titleOrange: "Vietnam",
-        desc: "Giải đấu Robotics chuẩn quốc tế dành cho học sinh lớp 7–12 (12–18 tuổi)<br />do Trường Đại học FPT được FIRST® (Hoa Kỳ) ủy quyền tổ chức độc quyền tại Việt Nam.<br />Nơi các đội thi tự chế tạo robot, lập trình chiến thuật<br />và lan tỏa tinh thần STEM.",
+        desc: "Giải đấu Robotics chuẩn quốc tế dành cho học sinh lớp 7–12 (12–18 tuổi)<br />do Trường Đại học FPT được FIRST® (Hoa Kỳ) ủy quyền tổ chức độc quyền tại Việt Nam.<br />Nơi các đội thi tự chế tạo robot, lập trình chiến thuật và lan tỏa tinh thần STEM.",
         ctaPrimary: "▶ Xem Trailer mùa giải ↗",
         ctaSecondary: "Khám phá thử thách BIOBUZZ™",
         organizer: "Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)",
