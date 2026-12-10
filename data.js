@@ -52,8 +52,7 @@ window.FTC_DATA = {
       stats: [
         { num: "12–18", label: "Độ tuổi tham gia (Lớp 7–12)" },
         { num: "3–15", label: "Thành viên mỗi đội thi" },
-        { num: "12×12 ft", label: "Sân thi đấu liên minh đối kháng" },
-        { num: "USA 🇺🇸", label: "Cơ hội tiến ra FIRST Championship" }
+        { num: "USA 🇺🇸", label: "Cơ hội thi đấu tại FIRST Championship" }
       ],
       overview: {
         eyebrow: "More Than Robots",
@@ -74,7 +73,7 @@ window.FTC_DATA = {
       },
       season: {
         eyebrow: "Mùa giải 2026–2027",
-        title: "Thử thách BIOBUZZ™ presented by RTX — Bảo vệ đa dạng sinh học",
+        title: "Thử thách BIOBUZZ™ presented by RTX — Đa dạng sinh học",
         subtitle: "Lấy cảm hứng từ vai trò của các loài thụ phấn và hệ sinh thái tự nhiên, robot sẽ thực hiện các nhiệm vụ thu thập phấn hoa, mật hoa và cân bằng sinh thái trên sân đấu 12×12 ft.",
         tabs: [
           {
@@ -220,8 +219,7 @@ window.FTC_DATA = {
       stats: [
         { num: "12–18", label: "Student Ages (Grades 7–12)" },
         { num: "3–15", label: "Team Members per Squad" },
-        { num: "12×12 ft", label: "Head-to-Head Alliance Field" },
-        { num: "USA 🇺🇸", label: "Pathway to FIRST Championship" }
+        { num: "USA 🇺🇸", label: "Opportunity to compete at FIRST Championship" }
       ],
       overview: {
         eyebrow: "More Than Robots",
