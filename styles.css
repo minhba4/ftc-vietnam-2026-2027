@@ -538,6 +538,14 @@ button {
   margin-bottom: 24px;
 }
 
+.season-lockup-img {
+  width: 100%;
+  max-width: 290px;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
 .emblem-title {
   font-family: var(--font-display);
   font-size: 2rem;
