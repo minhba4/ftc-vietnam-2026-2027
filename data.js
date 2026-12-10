@@ -41,7 +41,7 @@ window.FTC_DATA = {
         ctaPrimary: "▶ Xem Trailer mùa giải ↗",
         ctaSecondary: "Khám phá thử thách BIOBUZZ™",
         organizer: "Đơn vị tổ chức độc quyền tại Việt Nam: Trường Đại học FPT (FPT University)",
-        cardBadge: "2026–2027 SEASON",
+        cardBadge: "MÙA GIẢI 2026–2027",
         emblemTitle: "BIOBUZZ™",
         emblemSub: "Đa dạng sinh học & Hệ sinh thái tương lai",
         countdownLabel: "Đếm ngược tới Regional Championship (25–28/02/2027)",
