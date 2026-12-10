@@ -179,7 +179,7 @@ window.FTC_DATA = {
       },
       footer: {
         copy: "© 2026 FIRST® Tech Challenge Vietnam (Thử thách BIOBUZZ™ 2026–2027).<br />Tổ chức bởi Trường Đại học FPT.",
-        fanpage: "Fanpage vn.ftc",
+        fanpage: "Fanpage FTC VN",
         communityGroup: "Community Group",
         official: "FIRST® Official",
         top: "Lên đầu trang ↑"
@@ -346,7 +346,7 @@ window.FTC_DATA = {
       },
       footer: {
         copy: "© 2026 FIRST® Tech Challenge Vietnam (BIOBUZZ™ Challenge 2026–2027).<br />Organized by FPT University.",
-        fanpage: "Fanpage vn.ftc",
+        fanpage: "Fanpage FTC VN",
         communityGroup: "Community Group",
         official: "FIRST® Official",
         top: "Back to top ↑"
