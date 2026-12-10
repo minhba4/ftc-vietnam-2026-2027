@@ -120,7 +120,7 @@
     $("#hero-title-start").textContent = t.hero.titleStart;
     $("#hero-title-blue").textContent = t.hero.titleBlue;
     $("#hero-title-orange").textContent = t.hero.titleOrange;
-    $("#hero-desc").textContent = t.hero.desc;
+    $("#hero-desc").innerHTML = t.hero.desc;
     $("#hero-cta-primary").textContent = t.hero.ctaPrimary;
     $("#hero-cta-secondary").textContent = t.hero.ctaSecondary;
     $("#hero-organizer").textContent = t.hero.organizer;
